@@ -268,6 +268,8 @@ COPY = {
         "lang_en_sub": "ACTIVE PROFILE",
         "lang_pt_label": "PORTUGUÊS (BR)",
         "lang_pt_sub": "SWITCH TO PT-BR",
+        "portfolio_cta_left": "INTERACTIVE PORTFOLIO // CASE STUDIES, 300-DPI FIGURES & CV",
+        "portfolio_cta_right": "luckaskings.github.io  >>",
         "links_heading": "uplinks",
         "links_counter": "01 // CHANNELS",
         "tiles": [
@@ -357,6 +359,8 @@ COPY = {
         "lang_en_sub": "MUDAR PARA INGLÊS",
         "lang_pt_label": "PORTUGUÊS (BR)",
         "lang_pt_sub": "PERFIL ATIVO",
+        "portfolio_cta_left": "PORTFÓLIO INTERATIVO // ESTUDOS DE CASO, FIGURAS 300-DPI & CV",
+        "portfolio_cta_right": "luckaskings.github.io  >>",
         "links_heading": "conexoes",
         "links_counter": "01 // CANAIS",
         "tiles": [
@@ -525,6 +529,18 @@ def build_lang_tab(active_lang: str, tab_lang: str, c: dict) -> str:
 <text x="{bx+32}" y="24" font-weight="700" fill="{BRIGHT if is_active else BODY}" style="font-size:12px">{e(label)}</text>
 <text x="{bx+bw-14}" y="24" text-anchor="end" fill="{CYAN if is_active else MUTED}" style="font-size:10.5px;letter-spacing:1px">{e(sub)}</text>"""
     return slice_half(col, h, body, title=label, desc=sub)
+
+
+def build_portfolio_cta(c: dict) -> str:
+    """Full-width 880x40 clickable neon banner linking to luckaskings.github.io."""
+    h = 40
+    body = f"""<path d="M{X} 4H{RX-10}L{RX} 14V36H{X}Z" fill="{MAGENTA}" fill-opacity=".1"/>
+<path d="M{X} 4H{RX-10}L{RX} 14V36H{X}Z" fill="none" stroke="{MAGENTA}" stroke-opacity=".75"/>
+<circle cx="{X+18}" cy="20" r="3.5" fill="{GREEN}" class="dot"/>
+<circle cx="{X+18}" cy="20" r="3.5" fill="{GREEN}" filter="url(#g)" class="dot"/>
+<text x="{X+32}" y="24" font-weight="700" class="wh" style="font-size:11.5px;letter-spacing:.7px">{e(c['portfolio_cta_left'])}</text>
+<text x="{RX-16}" y="24" text-anchor="end" font-weight="700" class="mg" style="font-size:11.5px;letter-spacing:.8px">{e(c['portfolio_cta_right'])}</text>"""
+    return slice_full(h, body, title=c["portfolio_cta_left"], desc=c["portfolio_cta_right"])
 
 
 def build_links_header(c: dict) -> str:
@@ -889,10 +905,16 @@ def build_readme(lang: str, c: dict, stats: dict) -> str:
         f'<a href="{st_live}"><img src="{p}/launch-studyathon.svg" width="50%" align="top" alt="{e(c["proj_studyathon"]["launch"])}"></a>'
     )
 
+    portfolio_url = "https://luckaskings.github.io/"
+    portfolio_row = (
+        f'<a href="{portfolio_url}"><img src="{p}/portfolio-cta.svg" width="100%" align="top" alt="{e(c["portfolio_cta_left"])} — {e(c["portfolio_cta_right"])}"></a>'
+    )
+
     lines = [
         '<p align="center">',
         f'<img src="{p}/header.svg" width="100%" align="top" alt="{e(c["title_name"])} — {e(c["role_line"])}">',
         lang_row,
+        portfolio_row,
         f'<img src="{p}/links.svg" width="100%" align="top" alt="{e(c["links_heading"])}">',
         links_row,
         f'<img src="{p}/stats.svg" width="100%" align="top" alt="{e(c["stats_heading"])}">',
@@ -927,6 +949,7 @@ def render_language(lang: str, stats: dict) -> None:
         out_dir / "header.svg": build_header(c),
         out_dir / "lang-en.svg": build_lang_tab(lang, "en", c),
         out_dir / "lang-pt.svg": build_lang_tab(lang, "pt", c),
+        out_dir / "portfolio-cta.svg": build_portfolio_cta(c),
         out_dir / "links.svg": build_links_header(c),
         out_dir / "stats.svg": build_stats(c, stats),
         out_dir / "data-pulse.svg": build_data_pulse(c),
