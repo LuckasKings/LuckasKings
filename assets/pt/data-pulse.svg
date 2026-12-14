@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-labelledby="t d">
+<title id="t">pulso_pipeline_dados</title>
+<desc id="d">FLUXO DE TELEMETRIA CLÍNICA &amp; CARDÍACA NO SUS // MLOPS CONTÍNUO</desc>
+<style>
+text{font-family:'JetBrains Mono','Cascadia Code','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.mg{fill:#ff2bd6}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.am{fill:#f0b429}.wh{fill:#f0fbff}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.ln{animation:fadein .4s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+@keyframes flow{from{stroke-dashoffset:48}to{stroke-dashoffset:0}}
+@keyframes ecg{0%{stroke-dashoffset:820}100%{stroke-dashoffset:0}}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.flow{stroke-dasharray:10 14;animation:flow 1.4s linear infinite}
+.ecg{stroke-dasharray:820;animation:ecg 4.2s linear infinite}
+.eqbar{transform-box:fill-box;transform-origin:bottom center;animation:eq 2.2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+
+</defs>
+<path d="M16 -40V320M864 -40V320" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="280" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="280" fill="url(#grid)"/>
+<text x="52" y="52" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".75" style="font-size:19px">~/</text>
+<text x="52" y="52" font-weight="700" style="font-size:19px"><tspan class="cy">~/</tspan><tspan class="wh">pulso_pipeline_dados</tspan></text>
+<text x="828" y="52" text-anchor="end" letter-spacing="2" fill="#6e7681" style="font-size:11px">03 // ARQUITETURA ATIVA</text>
+<line x1="52" y1="65" x2="828" y2="65" stroke="#00d9ff" stroke-opacity=".35"/>
+<line x1="52" y1="65" x2="182" y2="65" stroke="#00d9ff" stroke-width="2"/>
+<line x1="52" y1="65" x2="182" y2="65" stroke="#00d9ff" stroke-width="3" filter="url(#g)"/>
+<g class="ln" style="animation-delay:0.18s">
+<path d="M52 84H212L222 94V152H52Z" fill="#070c17"/>
+<path d="M52 84H212L222 94V152H52Z" fill="#00d9ff" fill-opacity=".06" stroke="#00d9ff" stroke-opacity=".6"/>
+<circle cx="66" cy="106" r="3.5" fill="#00d9ff" class="dot"/>
+<text x="76" y="110" font-weight="700" fill="#00d9ff" style="font-size:12px">01. INGESTÃO</text>
+<text x="66" y="133" class="fg" style="font-size:11px">DataSUS · SQL · APIs</text>
+</g>
+<line x1="222" y1="118" x2="254" y2="118" stroke="#00d9ff" stroke-opacity=".25" stroke-width="2"/>
+<line x1="222" y1="118" x2="254" y2="118" stroke="#00d9ff" stroke-width="2.5" class="flow"/>
+<g class="ln" style="animation-delay:0.28s">
+<path d="M254 84H414L424 94V152H254Z" fill="#070c17"/>
+<path d="M254 84H414L424 94V152H254Z" fill="#3fb950" fill-opacity=".06" stroke="#3fb950" stroke-opacity=".6"/>
+<circle cx="268" cy="106" r="3.5" fill="#3fb950" class="dot"/>
+<text x="278" y="110" font-weight="700" fill="#3fb950" style="font-size:12px">02. ENGENHARIA</text>
+<text x="268" y="133" class="fg" style="font-size:11px">DuckDB · Python · QA</text>
+</g>
+<line x1="424" y1="118" x2="456" y2="118" stroke="#00d9ff" stroke-opacity=".25" stroke-width="2"/>
+<line x1="424" y1="118" x2="456" y2="118" stroke="#00d9ff" stroke-width="2.5" class="flow"/>
+<g class="ln" style="animation-delay:0.38s">
+<path d="M456 84H616L626 94V152H456Z" fill="#070c17"/>
+<path d="M456 84H616L626 94V152H456Z" fill="#ff2bd6" fill-opacity=".06" stroke="#ff2bd6" stroke-opacity=".6"/>
+<circle cx="470" cy="106" r="3.5" fill="#ff2bd6" class="dot"/>
+<text x="480" y="110" font-weight="700" fill="#ff2bd6" style="font-size:12px">03. MODELAGEM</text>
+<text x="470" y="133" class="fg" style="font-size:11px">LightGBM · Econometria</text>
+</g>
+<line x1="626" y1="118" x2="658" y2="118" stroke="#00d9ff" stroke-opacity=".25" stroke-width="2"/>
+<line x1="626" y1="118" x2="658" y2="118" stroke="#00d9ff" stroke-width="2.5" class="flow"/>
+<g class="ln" style="animation-delay:0.48s">
+<path d="M658 84H818L828 94V152H658Z" fill="#070c17"/>
+<path d="M658 84H818L828 94V152H658Z" fill="#f0b429" fill-opacity=".06" stroke="#f0b429" stroke-opacity=".6"/>
+<circle cx="672" cy="106" r="3.5" fill="#f0b429" class="dot"/>
+<text x="682" y="110" font-weight="700" fill="#f0b429" style="font-size:12px">04. IMPACTO</text>
+<text x="672" y="133" class="fg" style="font-size:11px">Power BI · Streamlit</text>
+</g>
+<rect x="52" y="174" width="776" height="88" rx="4" fill="#070c17" stroke="#00d9ff" stroke-opacity=".35"/>
+<text x="66" y="194" font-weight="700" class="dim" style="font-size:10.5px;letter-spacing:1.2px">FLUXO DE TELEMETRIA CLÍNICA &amp; CARDÍACA NO SUS // MLOPS CONTÍNUO</text>
+<circle cx="810" cy="190" r="4" fill="#ff2bd6" class="dot"/>
+<rect x="66" y="244" width="14" height="10" rx="1.5" fill="#00d9ff" fill-opacity=".24" class="eqbar" style="animation-delay:0.00s"/>
+<rect x="93" y="227" width="14" height="27" rx="1.5" fill="#3fb950" fill-opacity=".24" class="eqbar" style="animation-delay:0.22s"/>
+<rect x="120" y="234" width="14" height="20" rx="1.5" fill="#ff2bd6" fill-opacity=".24" class="eqbar" style="animation-delay:0.44s"/>
+<rect x="147" y="241" width="14" height="13" rx="1.5" fill="#f0b429" fill-opacity=".24" class="eqbar" style="animation-delay:0.66s"/>
+<rect x="174" y="224" width="14" height="30" rx="1.5" fill="#00d9ff" fill-opacity=".24" class="eqbar" style="animation-delay:0.88s"/>
+<rect x="201" y="231" width="14" height="23" rx="1.5" fill="#3fb950" fill-opacity=".24" class="eqbar" style="animation-delay:1.10s"/>
+<rect x="228" y="238" width="14" height="16" rx="1.5" fill="#ff2bd6" fill-opacity=".24" class="eqbar" style="animation-delay:1.32s"/>
+<rect x="255" y="221" width="14" height="33" rx="1.5" fill="#f0b429" fill-opacity=".24" class="eqbar" style="animation-delay:0.00s"/>
+<rect x="282" y="228" width="14" height="26" rx="1.5" fill="#00d9ff" fill-opacity=".24" class="eqbar" style="animation-delay:0.22s"/>
+<rect x="309" y="235" width="14" height="19" rx="1.5" fill="#3fb950" fill-opacity=".24" class="eqbar" style="animation-delay:0.44s"/>
+<rect x="336" y="242" width="14" height="12" rx="1.5" fill="#ff2bd6" fill-opacity=".24" class="eqbar" style="animation-delay:0.66s"/>
+<rect x="363" y="225" width="14" height="29" rx="1.5" fill="#f0b429" fill-opacity=".24" class="eqbar" style="animation-delay:0.88s"/>
+<rect x="390" y="232" width="14" height="22" rx="1.5" fill="#00d9ff" fill-opacity=".24" class="eqbar" style="animation-delay:1.10s"/>
+<rect x="417" y="239" width="14" height="15" rx="1.5" fill="#3fb950" fill-opacity=".24" class="eqbar" style="animation-delay:1.32s"/>
+<rect x="444" y="222" width="14" height="32" rx="1.5" fill="#ff2bd6" fill-opacity=".24" class="eqbar" style="animation-delay:0.00s"/>
+<rect x="471" y="229" width="14" height="25" rx="1.5" fill="#f0b429" fill-opacity=".24" class="eqbar" style="animation-delay:0.22s"/>
+<rect x="498" y="236" width="14" height="18" rx="1.5" fill="#00d9ff" fill-opacity=".24" class="eqbar" style="animation-delay:0.44s"/>
+<rect x="525" y="243" width="14" height="11" rx="1.5" fill="#3fb950" fill-opacity=".24" class="eqbar" style="animation-delay:0.66s"/>
+<rect x="552" y="226" width="14" height="28" rx="1.5" fill="#ff2bd6" fill-opacity=".24" class="eqbar" style="animation-delay:0.88s"/>
+<rect x="579" y="233" width="14" height="21" rx="1.5" fill="#f0b429" fill-opacity=".24" class="eqbar" style="animation-delay:1.10s"/>
+<rect x="606" y="240" width="14" height="14" rx="1.5" fill="#00d9ff" fill-opacity=".24" class="eqbar" style="animation-delay:1.32s"/>
+<rect x="633" y="223" width="14" height="31" rx="1.5" fill="#3fb950" fill-opacity=".24" class="eqbar" style="animation-delay:0.00s"/>
+<rect x="660" y="230" width="14" height="24" rx="1.5" fill="#ff2bd6" fill-opacity=".24" class="eqbar" style="animation-delay:0.22s"/>
+<rect x="687" y="237" width="14" height="17" rx="1.5" fill="#f0b429" fill-opacity=".24" class="eqbar" style="animation-delay:0.44s"/>
+<rect x="714" y="244" width="14" height="10" rx="1.5" fill="#00d9ff" fill-opacity=".24" class="eqbar" style="animation-delay:0.66s"/>
+<rect x="741" y="227" width="14" height="27" rx="1.5" fill="#3fb950" fill-opacity=".24" class="eqbar" style="animation-delay:0.88s"/>
+<rect x="768" y="234" width="14" height="20" rx="1.5" fill="#ff2bd6" fill-opacity=".24" class="eqbar" style="animation-delay:1.10s"/>
+<rect x="795" y="241" width="14" height="13" rx="1.5" fill="#f0b429" fill-opacity=".24" class="eqbar" style="animation-delay:1.32s"/>
+<path d="M66 228 H140 L152 228 L160 218 L168 236 L176 202 L185 246 L194 216 L202 228 H340 L352 228 L360 215 L368 238 L376 200 L385 248 L394 214 L402 228 H540 L552 228 L560 216 L568 235 L576 204 L585 245 L594 216 L602 228 H730 L740 218 L748 236 L756 205 L765 244 L774 218 L782 228 H814" fill="none" stroke="#00d9ff" stroke-opacity=".22" stroke-width="1.5"/>
+<path d="M66 228 H140 L152 228 L160 218 L168 236 L176 202 L185 246 L194 216 L202 228 H340 L352 228 L360 215 L368 238 L376 200 L385 248 L394 214 L402 228 H540 L552 228 L560 216 L568 235 L576 204 L585 245 L594 216 L602 228 H730 L740 218 L748 236 L756 205 L765 244 L774 218 L782 228 H814" fill="none" stroke="#00d9ff" stroke-width="2.2" filter="url(#g)" class="ecg"/>
+<path d="M66 228 H140 L152 228 L160 218 L168 236 L176 202 L185 246 L194 216 L202 228 H340 L352 228 L360 215 L368 238 L376 200 L385 248 L394 214 L402 228 H540 L552 228 L560 216 L568 235 L576 204 L585 245 L594 216 L602 228 H730 L740 218 L748 236 L756 205 L765 244 L774 218 L782 228 H814" fill="none" stroke="#f0fbff" stroke-width="1.4" class="ecg"/>
+<path d="M16 0V280M864 0V280" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<g fill="none" stroke="#00d9ff" stroke-width="2"></g>
+</svg>

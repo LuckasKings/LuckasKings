@@ -1,0 +1,25 @@
+{
+  "fetched_at": "2026-12-14T17:20:00Z",
+  "login": "LuckasKings",
+  "member_since": "2022-10-12",
+  "public_repos": 4,
+  "followers": 2,
+  "total_stars": 5,
+  "total_forks": 7,
+  "contributions_last_year": 66,
+  "total_commit_contributions": 64,
+  "repos": {
+    "conecte_sus": {
+      "stars": 5,
+      "forks": 7,
+      "url": "https://github.com/LuckasKings/conecte_sus",
+      "homepage": "https://contecte-sus-lucasleodata.streamlit.app/"
+    },
+    "studyathon_2026": {
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/LuckasKings/studyathon_2026",
+      "homepage": "https://studyathon-2026-coracao-gauderio.streamlit.app/"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-labelledby="t d">
+<title id="t">stack_tecnologica</title>
+<desc id="d">06 // FERRAMENTAS</desc>
+<style>
+text{font-family:'JetBrains Mono','Cascadia Code','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
+.dim{fill:#8b949e}.cy{fill:#00d9ff}.mg{fill:#ff2bd6}.fg{fill:#c9d1d9}.gr{fill:#3fb950}.am{fill:#f0b429}.wh{fill:#f0fbff}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.ln{animation:fadein .4s ease-out both}
+.cursor{animation:blink 1.05s step-end infinite}
+.dot{animation:pulse 2s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#00d9ff" stroke-opacity=".06"/></pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="g" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+
+</defs>
+<path d="M16 -40V320M864 -40V320" fill="none" stroke="#00d9ff" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+<rect x="16" y="0" width="848" height="280" fill="#03040a"/>
+<rect x="16" y="0" width="848" height="280" fill="url(#grid)"/>
+<text x="52" y="52" font-weight="700" fill="#00d9ff" filter="url(#g)" opacity=".75" style="font-size:19px">~/</text>
+<text x="52" y="52" font-weight="700" style="font-size:19px"><tspan class="cy">~/</tspan><tspan class="wh">stack_tecnologica</tspan></text>
+<text x="828" y="52" text-anchor="end" letter-spacing="2" fill="#6e7681" style="font-size:11px">06 // FERRAMENTAS</text>
+<line x1="52" y1="65" x2="828" y2="65" stroke="#00d9ff" stroke-opacity=".35"/>
+<line x1="52" y1="65" x2="182" y2="65" stroke="#00d9ff" stroke-width="2"/>
+<line x1="52" y1="65" x2="182" y2="65" stroke="#00d9ff" stroke-width="3" filter="url(#g)"/>
+<g class="ln" style="animation-delay:0.20s">
+<rect x="52" y="86" width="776" height="28" rx="3" fill="#070c17" stroke="#00d9ff" stroke-opacity=".28"/>
+<rect x="52" y="86" width="4" height="28" fill="#00d9ff"/>
+<text x="68" y="104" font-weight="700" fill="#00d9ff" style="font-size:11.5px;letter-spacing:.7px">LINGUAGENS &amp; SQL</text>
+<text x="252" y="104" class="wh" style="font-size:12.5px">Python · SQL (T-SQL / DuckDB / PostgreSQL) · R · DAX</text>
+</g>
+<g class="ln" style="animation-delay:0.28s">
+<rect x="52" y="122" width="776" height="28" rx="3" fill="#070c17" stroke="#3fb950" stroke-opacity=".28"/>
+<rect x="52" y="122" width="4" height="28" fill="#3fb950"/>
+<text x="68" y="140" font-weight="700" fill="#3fb950" style="font-size:11.5px;letter-spacing:.7px">ENGENHARIA DE DADOS</text>
+<text x="252" y="140" class="wh" style="font-size:12.5px">Pandas · Polars · Apache Airflow · Hive Parquet · ETL QA</text>
+</g>
+<g class="ln" style="animation-delay:0.36s">
+<rect x="52" y="158" width="776" height="28" rx="3" fill="#070c17" stroke="#f0b429" stroke-opacity=".28"/>
+<rect x="52" y="158" width="4" height="28" fill="#f0b429"/>
+<text x="68" y="176" font-weight="700" fill="#f0b429" style="font-size:11.5px;letter-spacing:.7px">BI &amp; VISUALIZAÇÃO</text>
+<text x="252" y="176" class="wh" style="font-size:12.5px">Power BI · Streamlit · Plotly · Matplotlib · Excel</text>
+</g>
+<g class="ln" style="animation-delay:0.44s">
+<rect x="52" y="194" width="776" height="28" rx="3" fill="#070c17" stroke="#ff2bd6" stroke-opacity=".28"/>
+<rect x="52" y="194" width="4" height="28" fill="#ff2bd6"/>
+<text x="68" y="212" font-weight="700" fill="#ff2bd6" style="font-size:11.5px;letter-spacing:.7px">ML &amp; ECONOMETRIA</text>
+<text x="252" y="212" class="wh" style="font-size:12.5px">LightGBM · Scikit-Learn · Overlap Weights · GLM Two-Part</text>
+</g>
+<g class="ln" style="animation-delay:0.52s">
+<rect x="52" y="230" width="776" height="28" rx="3" fill="#070c17" stroke="#00d9ff" stroke-opacity=".28"/>
+<rect x="52" y="230" width="4" height="28" fill="#00d9ff"/>
+<text x="68" y="248" font-weight="700" fill="#00d9ff" style="font-size:11.5px;letter-spacing:.7px">CLOUD &amp; MLOPS</text>
+<text x="252" y="248" class="wh" style="font-size:12.5px">GCP · GitHub Actions · Champion/Challenger · Git</text>
+</g>
+<path d="M16 0V280M864 0V280" fill="none" stroke="#00d9ff" stroke-width="1.2"/>
+<g fill="none" stroke="#00d9ff" stroke-width="2"></g>
+</svg>
