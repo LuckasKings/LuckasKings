@@ -255,7 +255,7 @@ def heading(y: int, name: str, counter: str) -> str:
 COPY = {
     "en": {
         "lang": "en",
-        "title_name": "Lucas Leonardo Reis",
+        "title_name": "Lucas Leonardo Ciaramella Reis",
         "sys_left": "SYS://DATA-LAB // NODE:LUCKASKINGS",
         "sys_right": "ONLINE · PORTO ALEGRE, BR",
         "whoami": "$ whoami",
@@ -344,7 +344,7 @@ COPY = {
     },
     "pt": {
         "lang": "pt",
-        "title_name": "Lucas Leonardo Reis",
+        "title_name": "Lucas Leonardo Ciaramella Reis",
         "sys_left": "SYS://DATA-LAB // NO:LUCKASKINGS",
         "sys_right": "ONLINE · PORTO ALEGRE, RS",
         "whoami": "$ whoami",
@@ -466,10 +466,10 @@ def build_header(c: dict) -> str:
 </g>
 
 <g class="name">
-  <text x="{X}" y="156" font-weight="800" fill="{CYAN}" opacity=".35" filter="url(#tglow)" style="font-size:40px;letter-spacing:2px">{e(name)}</text>
-  <text x="{X}" y="156" font-weight="800" fill="{MAGENTA}" opacity=".55" class="gm" style="font-size:40px;letter-spacing:2px">{e(name)}</text>
-  <text x="{X}" y="156" font-weight="800" fill="{CYAN}" opacity=".55" class="gc" style="font-size:40px;letter-spacing:2px">{e(name)}</text>
-  <text x="{X}" y="156" font-weight="800" class="wh" style="font-size:40px;letter-spacing:2px">{e(name)}</text>
+  <text x="{X}" y="156" font-weight="800" fill="{CYAN}" opacity=".35" filter="url(#tglow)" style="font-size:34px;letter-spacing:1.2px">{e(name)}</text>
+  <text x="{X}" y="156" font-weight="800" fill="{MAGENTA}" opacity=".55" class="gm" style="font-size:34px;letter-spacing:1.2px">{e(name)}</text>
+  <text x="{X}" y="156" font-weight="800" fill="{CYAN}" opacity=".55" class="gc" style="font-size:34px;letter-spacing:1.2px">{e(name)}</text>
+  <text x="{X}" y="156" font-weight="800" class="wh" style="font-size:34px;letter-spacing:1.2px">{e(name)}</text>
 </g>
 
 <line x1="{X}" y1="176" x2="{RX}" y2="176" stroke="{CYAN}" stroke-opacity=".28"/>

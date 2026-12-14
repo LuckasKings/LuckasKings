@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-labelledby="t d">
-<title id="t">Lucas Leonardo Reis — Data &amp; Analytics Profile</title>
+<title id="t">Lucas Leonardo Ciaramella Reis — Data &amp; Analytics Profile</title>
 <desc id="d">senior data analyst · analytics engineer · health-tech ai. +8 yrs in BI, SQL, Python ETL &amp; clinical decision systems.</desc>
 <style>
 text{font-family:'JetBrains Mono','Cascadia Code','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px}
@@ -43,10 +43,10 @@ text{font-family:'JetBrains Mono','Cascadia Code','Fira Code',ui-monospace,SFMon
 </g>
 
 <g class="name">
-  <text x="52" y="156" font-weight="800" fill="#00d9ff" opacity=".35" filter="url(#tglow)" style="font-size:40px;letter-spacing:2px">LUCAS LEONARDO REIS</text>
-  <text x="52" y="156" font-weight="800" fill="#ff2bd6" opacity=".55" class="gm" style="font-size:40px;letter-spacing:2px">LUCAS LEONARDO REIS</text>
-  <text x="52" y="156" font-weight="800" fill="#00d9ff" opacity=".55" class="gc" style="font-size:40px;letter-spacing:2px">LUCAS LEONARDO REIS</text>
-  <text x="52" y="156" font-weight="800" class="wh" style="font-size:40px;letter-spacing:2px">LUCAS LEONARDO REIS</text>
+  <text x="52" y="156" font-weight="800" fill="#00d9ff" opacity=".35" filter="url(#tglow)" style="font-size:34px;letter-spacing:1.2px">LUCAS LEONARDO CIARAMELLA REIS</text>
+  <text x="52" y="156" font-weight="800" fill="#ff2bd6" opacity=".55" class="gm" style="font-size:34px;letter-spacing:1.2px">LUCAS LEONARDO CIARAMELLA REIS</text>
+  <text x="52" y="156" font-weight="800" fill="#00d9ff" opacity=".55" class="gc" style="font-size:34px;letter-spacing:1.2px">LUCAS LEONARDO CIARAMELLA REIS</text>
+  <text x="52" y="156" font-weight="800" class="wh" style="font-size:34px;letter-spacing:1.2px">LUCAS LEONARDO CIARAMELLA REIS</text>
 </g>
 
 <line x1="52" y1="176" x2="828" y2="176" stroke="#00d9ff" stroke-opacity=".28"/>
